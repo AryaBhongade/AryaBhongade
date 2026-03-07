@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Arya 👋
 
-<!--
-**AryaBhongade/AryaBhongade** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech AI Student  
+💻 Interested in Computer Vision  
 
-Here are some ideas to get you started:
+## Skills
+- Python
+- OpenCV
+- NumPy
+- Computer Vision
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+🔹 Color Detection System  
+Real-time color detection using OpenCV supporting both image and webcam input.
+
+👉 https://github.com/AryaBhongade/color-detection-system
+
+## Currently Learning
+- Advanced Computer Vision
+- AI Projects for internships
