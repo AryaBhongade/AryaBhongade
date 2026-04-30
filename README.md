@@ -3,11 +3,12 @@
 </h1>
 
 ## ⭐ About Me
-'''diff
+```diff
 + 🚀 Building real-world AI projects
 + 👁️ Focused on Computer Vision systems
 + 🧠 Learning Deep Learning & Model Deployment
 + 🌐 Integrating AI with Web Applications
+```
 
 ---
 
