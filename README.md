@@ -2,10 +2,8 @@
   <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=35&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Arya+Bhongade;AI+Engineering+Student;Computer+Vision+Enthusiast" />
 </h1>
 
----
-
 ## ⭐ About Me
-diff
+'''diff
 + 🚀 Building real-world AI projects
 + 👁️ Focused on Computer Vision systems
 + 🧠 Learning Deep Learning & Model Deployment
