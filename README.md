@@ -4,29 +4,12 @@
 
 ---
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=20&duration=2500&pause=800&color=00F7FF&center=true&vCenter=true&width=600&lines=Building+Real+World+AI+Projects;Focused+on+Computer+Vision;Learning+Deep+Learning+%26+Deployment" />
-</p>
-
----
-
 ## ⭐ About Me
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=18&duration=2500&pause=1000&color=36BCF7&center=true&vCenter=true&width=800&lines=B.Tech+in+Artificial+Intelligence;Passionate+about+Computer+Vision+%26+Generative+AI;Building+Driver+Drowsiness+Detection;Creating+Face+Login+Systems;Learning+FastAPI+%26+Model+Deployment" />
-</p>
-
----
-
-## 🌐 Connect With Me
-<p align="center">
-<a href="https://www.linkedin.com/in/arya-bhongade">
-<img src="https://skillicons.dev/icons?i=linkedin" height="40"/>
-</a>
-&nbsp;&nbsp;
-<a href="mailto:aryabhongade15@gmail.com">
-<img src="https://skillicons.dev/icons?i=gmail" height="40"/>
-</a>
-</p>
+diff
++ 🚀 Building real-world AI projects
++ 👁️ Focused on Computer Vision systems
++ 🧠 Learning Deep Learning & Model Deployment
++ 🌐 Integrating AI with Web Applications
 
 ---
 
@@ -90,4 +73,17 @@
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=AryaBhongade&theme=react-dark&hide_border=true&bg_color=0d1117" />
+</p>
+
+---
+
+## 🌐 Connect With Me
+<p align="center">
+<a href="https://www.linkedin.com/in/arya-bhongade">
+<img src="https://skillicons.dev/icons?i=linkedin" height="40"/>
+</a>
+&nbsp;&nbsp;
+<a href="mailto:aryabhongade15@gmail.com">
+<img src="https://skillicons.dev/icons?i=gmail" height="40"/>
+</a>
 </p>
