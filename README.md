@@ -1,17 +1,24 @@
-<h1 align="center">Hi 👋, I'm Arya</h1>
-<h3 align="center">AI Engineering Student | Computer Vision Enthusiast</h3>
+<h1 align="center">
+  Hi 👋, I'm Arya
+</h1>
+
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com/?lines=AI+Engineering+Student;Computer+Vision+Enthusiast;Building+Real+World+AI+Projects&center=true&width=500&height=45">
+</p>
+
+<h3 align="center">🚀 Future AI Vision Developer</h3>
 
 ---
 
 ## 🚀 About Me
-- 🎓 B.Tech in Artificial Intelligence
-- 👀 Interested in **Computer Vision & Generative AI**
+- 🎓 B.Tech in Artificial Intelligence  
+- 👀 Interested in **Computer Vision & Generative AI**  
 - 💻 Currently building:  
   - Driver Drowsiness Detection 🚗  
   - Face Login Web App 🔐  
-  - Personal Portfolio 🌐
-- 🧠 Learning: OpenCV, Deep Learning, FastAPI
-- 🎯 Goal: Become an AI Vision Developer
+  - Personal Portfolio 🌐  
+- 🧠 Learning: Deep Learning, FastAPI, Model Deployment  
+- 🎯 Goal: Become an AI Vision Developer  
 
 ---
 
@@ -29,14 +36,23 @@
 ### 💻 Languages
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
+---
+
 ### 🤖 AI / ML
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
 ![NumPy](https://img.shields.io/badge/Numpy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
+
+---
 
 ### 🌐 Web Development
 ![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+---
 
 ### ⚙️ Tools
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
@@ -64,11 +80,6 @@
 
 ---
 
-## 🧠 Quote I Believe In
-> "Build projects. Ship them. Learn fast. Repeat."
-
----
-
 ## 🐍 Contribution Snake Animation
 
 <p align="center">
@@ -77,5 +88,10 @@
 
 ---
 
+## 🧠 Quote I Believe In
+> Build. Fail. Improve. Repeat.
+
+---
+
 ## 🚀 Fun Fact
-- I turn coffee ☕ into AI models 🤖
+- I turn ideas 💡 into AI systems 🤖
